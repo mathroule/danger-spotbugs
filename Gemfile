@@ -10,7 +10,8 @@ gem 'rake', '~> 13.4'
 
 # Testing support
 gem 'rspec', '~> 3.13'
-gem 'simplecov', '~> 1.4', require: false
+# simplecov 1.4 requires Ruby >= 3.4, keep 1.3 while Ruby 3.3 is supported
+gem 'simplecov', '~> 1.3.3', require: false
 gem 'simplecov-cobertura', '~> 4.0', require: false
 
 # Linting code and docs
