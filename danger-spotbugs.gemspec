@@ -24,7 +24,7 @@ Gem::Specification.new do |spec|
 
   # General ruby development
   spec.add_development_dependency 'bundler', '~> 2.2.14'
-  spec.add_development_dependency 'rake', '~> 10.5.0'
+  spec.add_development_dependency 'rake', '~> 12.3.3'
 
   # Testing support
   spec.add_development_dependency 'codecov', '~> 0.5.1'
