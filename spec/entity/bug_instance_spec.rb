@@ -19,7 +19,9 @@ module Spotbugs
       expect(bug_instance.type).to eq(:warn)
       expect(bug_instance.absolute_path).to eq('/Users/developer/project/sample/app/src/main/java/com/github/sample/MainActivity.java')
       expect(bug_instance.relative_path).to eq('app/src/main/java/com/github/sample/MainActivity.java')
-      expect(bug_instance.description).to eq('Possible null pointer dereference of MainActivity.conversationAdapter in com.github.sample.MainActivity.onCreate(Bundle)')
+      expect(bug_instance.description).to eq(
+        'Possible null pointer dereference of MainActivity.conversationAdapter in com.github.sample.MainActivity.onCreate(Bundle)'
+      )
     end
 
     it 'should initialize with first bug instance and prefix without trailing file separator' do
@@ -35,7 +37,9 @@ module Spotbugs
       expect(bug_instance.type).to eq(:warn)
       expect(bug_instance.absolute_path).to eq('/Users/developer/project/sample/app/src/main/java/com/github/sample/MainActivity.java')
       expect(bug_instance.relative_path).to eq('app/src/main/java/com/github/sample/MainActivity.java')
-      expect(bug_instance.description).to eq('Possible null pointer dereference of MainActivity.conversationAdapter in com.github.sample.MainActivity.onCreate(Bundle)')
+      expect(bug_instance.description).to eq(
+        'Possible null pointer dereference of MainActivity.conversationAdapter in com.github.sample.MainActivity.onCreate(Bundle)'
+      )
     end
 
     it 'should initialize with first bug instance and unknown prefix' do
@@ -51,7 +55,9 @@ module Spotbugs
       expect(bug_instance.type).to eq(:warn)
       expect(bug_instance.absolute_path).to eq('/Users/developer/project/sample/app/src/main/java/com/github/sample/MainActivity.java')
       expect(bug_instance.relative_path).to eq('/Users/developer/project/sample/app/src/main/java/com/github/sample/MainActivity.java')
-      expect(bug_instance.description).to eq('Possible null pointer dereference of MainActivity.conversationAdapter in com.github.sample.MainActivity.onCreate(Bundle)')
+      expect(bug_instance.description).to eq(
+        'Possible null pointer dereference of MainActivity.conversationAdapter in com.github.sample.MainActivity.onCreate(Bundle)'
+      )
     end
 
     it 'should initialize with second bug instance' do
@@ -115,7 +121,9 @@ module Spotbugs
       expect(bug_instance.type).to eq(:warn)
       expect(bug_instance.absolute_path).to eq('/Users/developer/project/sample/app/src/main/java/com/github/sample/tools/Tools.java')
       expect(bug_instance.relative_path).to eq('app/src/main/java/com/github/sample/tools/Tools.java')
-      expect(bug_instance.description).to eq('Possible null pointer dereference of Tools$Helper.string in com.github.sample.tools.Tools$Helper.setText(TextView)')
+      expect(bug_instance.description).to eq(
+        'Possible null pointer dereference of Tools$Helper.string in com.github.sample.tools.Tools$Helper.setText(TextView)'
+      )
     end
 
     it 'should initialize with sixth bug instance' do
@@ -195,7 +203,9 @@ module Spotbugs
       expect(bug_instance.type).to eq(:warn)
       expect(bug_instance.absolute_path).to eq('/Users/developer/project/sample/app/src/main/java/com/github/sample/view/ConversationAdapter.java')
       expect(bug_instance.relative_path).to eq('app/src/main/java/com/github/sample/view/ConversationAdapter.java')
-      expect(bug_instance.description).to eq('Bad comparison of nonnegative value with -1 in com.github.sample.view.ConversationAdapter.setConversations(ArrayList)')
+      expect(bug_instance.description).to eq(
+        'Bad comparison of nonnegative value with -1 in com.github.sample.view.ConversationAdapter.setConversations(ArrayList)'
+      )
     end
   end
 end

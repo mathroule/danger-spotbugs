@@ -38,7 +38,7 @@ module Danger
   # @tags java, android, spotbugs
   #
   class DangerSpotbugs < Plugin
-    require_relative './entity/bug_instance'
+    require_relative 'entity/bug_instance'
 
     # Custom Gradle task to run.
     # This is useful when your project has different flavors.
@@ -125,7 +125,7 @@ module Danger
         exec_gradle_task
       end
 
-      report_files_expanded = Dir.glob(report_files).sort
+      report_files_expanded = Dir.glob(report_files)
       raise("Could not find matching SpotBugs report files for #{report_files} inside current directory") if report_files_expanded.empty?
 
       do_comment(report_files_expanded, inline_mode)

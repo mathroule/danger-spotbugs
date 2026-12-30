@@ -66,7 +66,9 @@ module Danger
         expect(spotbugs_issue1.type).to eq(:warn)
         expect(spotbugs_issue1.absolute_path).to eq('/Users/developer/project/sample/app/src/main/java/com/github/sample/MainActivity.java')
         expect(spotbugs_issue1.relative_path).to eq('app/src/main/java/com/github/sample/MainActivity.java')
-        expect(spotbugs_issue1.description).to eq('Possible null pointer dereference of MainActivity.conversationAdapter in com.github.sample.MainActivity.onCreate(Bundle)')
+        expect(spotbugs_issue1.description).to eq(
+          'Possible null pointer dereference of MainActivity.conversationAdapter in com.github.sample.MainActivity.onCreate(Bundle)'
+        )
 
         spotbugs_issue2 = spotbugs_issues[1]
         expect(spotbugs_issue2.rank).to eq(6)
@@ -98,7 +100,9 @@ module Danger
         expect(spotbugs_issue5.type).to eq(:warn)
         expect(spotbugs_issue5.absolute_path).to eq('/Users/developer/project/sample/app/src/main/java/com/github/sample/tools/Tools.java')
         expect(spotbugs_issue5.relative_path).to eq('app/src/main/java/com/github/sample/tools/Tools.java')
-        expect(spotbugs_issue5.description).to eq('Possible null pointer dereference of Tools$Helper.string in com.github.sample.tools.Tools$Helper.setText(TextView)')
+        expect(spotbugs_issue5.description).to eq(
+          'Possible null pointer dereference of Tools$Helper.string in com.github.sample.tools.Tools$Helper.setText(TextView)'
+        )
 
         spotbugs_issue6 = spotbugs_issues[5]
         expect(spotbugs_issue6.rank).to eq(8)
@@ -138,7 +142,9 @@ module Danger
         expect(spotbugs_issue10.type).to eq(:warn)
         expect(spotbugs_issue10.absolute_path).to eq('/Users/developer/project/sample/app/src/main/java/com/github/sample/view/ConversationAdapter.java')
         expect(spotbugs_issue10.relative_path).to eq('app/src/main/java/com/github/sample/view/ConversationAdapter.java')
-        expect(spotbugs_issue10.description).to eq('Bad comparison of nonnegative value with -1 in com.github.sample.view.ConversationAdapter.setConversations(ArrayList)')
+        expect(spotbugs_issue10.description).to eq(
+          'Bad comparison of nonnegative value with -1 in com.github.sample.view.ConversationAdapter.setConversations(ArrayList)'
+        )
       end
 
       it 'Report with report file not in target files' do
@@ -165,7 +171,9 @@ module Danger
         expect(spotbugs_issue1.type).to eq(:warn)
         expect(spotbugs_issue1.absolute_path).to eq('/Users/developer/project/sample/app/src/main/java/com/github/sample/MainActivity.java')
         expect(spotbugs_issue1.relative_path).to eq('app/src/main/java/com/github/sample/MainActivity.java')
-        expect(spotbugs_issue1.description).to eq('Possible null pointer dereference of MainActivity.conversationAdapter in com.github.sample.MainActivity.onCreate(Bundle)')
+        expect(spotbugs_issue1.description).to eq(
+          'Possible null pointer dereference of MainActivity.conversationAdapter in com.github.sample.MainActivity.onCreate(Bundle)'
+        )
 
         spotbugs_issue2 = spotbugs_issues[1]
         expect(spotbugs_issue2.rank).to eq(6)
@@ -197,7 +205,9 @@ module Danger
         expect(spotbugs_issue5.type).to eq(:warn)
         expect(spotbugs_issue5.absolute_path).to eq('/Users/developer/project/sample/app/src/main/java/com/github/sample/view/ConversationAdapter.java')
         expect(spotbugs_issue5.relative_path).to eq('app/src/main/java/com/github/sample/view/ConversationAdapter.java')
-        expect(spotbugs_issue5.description).to eq('Bad comparison of nonnegative value with -1 in com.github.sample.view.ConversationAdapter.setConversations(ArrayList)')
+        expect(spotbugs_issue5.description).to eq(
+          'Bad comparison of nonnegative value with -1 in com.github.sample.view.ConversationAdapter.setConversations(ArrayList)'
+        )
       end
 
       it 'Report without Gradle' do
@@ -215,7 +225,9 @@ module Danger
         @spotbugs.report_file = 'spec/fixtures/custom/spotbugs_report.xml'
         @spotbugs.skip_gradle_task = true
 
-        expect { @spotbugs.report }.to raise_error('Could not find matching SpotBugs report files for ["spec/fixtures/custom/spotbugs_report.xml"] inside current directory')
+        expect { @spotbugs.report }.to raise_error(
+          'Could not find matching SpotBugs report files for ["spec/fixtures/custom/spotbugs_report.xml"] inside current directory'
+        )
       end
     end
   end
