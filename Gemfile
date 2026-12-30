@@ -10,8 +10,8 @@ gem 'rake', '~> 13.4'
 
 # Testing support
 gem 'rspec', '~> 3.13'
-gem 'simplecov', '~> 0.22', require: false
-gem 'simplecov-cobertura', '~> 3.0', require: false
+gem 'simplecov', '~> 1.4', require: false
+gem 'simplecov-cobertura', '~> 4.0', require: false
 
 # Linting code and docs
 gem 'rubocop', '~> 1.93', require: false
